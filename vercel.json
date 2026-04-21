@@ -1,0 +1,20 @@
+{
+  "name": "bloomory",
+  "version": 2,
+  "public": true,
+  "buildCommand": "echo 'Project is ready to deploy'",
+  "outputDirectory": ".",
+  "env": {},
+  "regions": ["iad1"],
+  "functions": {},
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/index.html"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
